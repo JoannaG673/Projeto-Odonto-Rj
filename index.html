@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área Restrita</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="bg-success">
+
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Cadastro de Cliente:</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row row-gap-2">
+                            <!--nome,email e cpf-->
+                            <div class="col-lg-4">
+                                <input type="text" placeholder="Nome Completo" class="form-control">
+                            </div>
+                            <div class="col-lg-4">
+                                <input type="text" placeholder="e-mail" class="form-control">
+                            </div>
+                            <div class="col-lg-4">
+                                <input type="text" placeholder="CPF" class="form-control" id="cpf">
+                            </div>
+                            <h6> outras informações</h6>
+                            <!--data de nascimento, whats, login e senha -->
+                            <div class="col-lg-3">
+                                <input type="text" placeholder="Data de Nascimento" class="form-control" id="data">
+                            </div>
+                            <div class="col-lg-3">
+                                <input type="text" placeholder="telefone" class="form-control" id="whatsapp">
+                            </div>
+                            <div class="col-lg-3">
+                                <input type="text" placeholder="login" class="form-control">
+                            </div>
+                            <div class="col-lg-3">
+                                <input type="text" placeholder="senha" class="form-control">
+                            </div>
+                            <!--cep,logradouro, numero e complemento-->
+                            <h6>informações especiais</h6>
+                            <div class="col-lg-3">
+                                <input type="text" placeholder="CEP" class="form-control" id="cep">
+                            </div>
+                            <div class="col-lg-4">
+                                <input type="text" placeholder="logradouro" class="form-control" id="logradouro">
+                            </div>
+                            <div class="col-lg-2">
+                                <input type="text" placeholder="número" class="form-control" id="numero">
+                            </div>
+                            <div class="col-lg-3">
+                                <input type="text" placeholder="complemento" class="form-control" id="complemento">
+                            </div>
+                            <!--bairro, cidade e estado-->
+                            <div class="col-lg-2">
+                                <input type="text" placeholder="bairro" class="form-control" id="bairro">
+                            </div>
+                            <div class="col-lg-2">
+                                <input type="text" placeholder="cidade" class="form-control" id="cidade">
+                            </div>
+                            <div class="col-lg-2">
+                                <input type="text" placeholder="estado" class="form-control" id="estado">
+                            </div>
+                            <div class="col-12">
+                                <input class="form-check-input mt-md-1" id="termos" type="checkbox" value=""
+                                    aria-label="Checkbox for following text input">
+
+
+                                <label for="termos">Estou de acordo com os termos de privacidade.</label>
+
+                            </div>
+
+                        </div>
+                    </form>
+                    <button class="btn btn-success mt-3">Efetuar Cadastro</button>
+                </div>
+                <div class="modal-footer">
+                    <p>Dados Salvos e Seguros!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="container d-flex align-items-center min-vh-100">
+
+        <div class="row align-items-center bg-white">
+            <div class="col-lg-6 p-0">
+                <!-- <img src="img/mulher-1x1.webp" alt="" class="img-fluid d-none d-lg-block">
+                <img src="img/mulher-16x9.webp" alt="" class="img-fluid d-lg-none"> -->
+
+                <picture>
+                    <source srcset="img/mulher-1x1.webp" media="(min-width: 992px)">
+                    <!-- <source srcset="img/mulher-negra.jpg" media="(min-width: 576px)"> -->
+                    <img src="img/mulher-16x9.webp" alt="" class="img-fluid">
+                </picture>
+
+            </div>
+
+            <div class="col-lg-6 py-5 py-lg-0">
+                <img src="img/logo.svg" alt="" class="mb-3">
+                <h1>Que bom ter você de volta!</h1>
+                <p>Entre com suas informações para acessar o sistema!</p>
+
+                <form action="#" autocomplete="off">
+
+                    <div class="input">
+                        <label for="login">Digite seu login:</label>
+                        <input type="text" id="login" class="form-control mb-2">
+                    </div>
+
+                    <div class="input">
+                        <label for="senha">Digite sua senha:</label>
+                        <input type="password" id="senha" class="form-control mb-2">
+                        <img src="img/closed.svg" alt="" height="25" class="olho">
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100" data-bs-toggle="modal">Entrar no
+                        Sistema</button>
+                </form>
+
+                <div class="mt-3 text-end"> <!--Joga o texto pro lado direito-->
+                    <a href="# " data-bs-toggle="modal" data-bs-target="#exampleModal">Não tem conta? Cadastre-se
+                        aqui!</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="container-fluid bg-dark py-3 fixed-bottom" id="conteudo-lgpd">
+
+        <div class="row">
+            <div class="col-lg-10 text-white">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat error voluptatum rem accusamus ipsa
+                magnam at earum repellat dolore odio minus cupiditate quis excepturi enim amet quia fugiat sapiente,
+                dicta voluptas velit? Aperiam beatae ducimus similique a vero at quod?
+            </div>
+
+            <div class="col-lg-2">
+                <button class="btn btn-warning" id="btn-lgpd">Estou Ciente!</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/login.js"></script>
+    <script src="js/lgpd.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/cadastro.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-mask-plugin@1.14.16/dist/jquery.mask.min.js"></script>
+
+    <!--incializar a bibliotecare chamar o seletor-->
+    <script>
+        $(document).ready(function(){
+                              
+          $('#cep').mask('00000-000');
+          $('#cpf').mask('000.000.000-00');
+          $('#data').mask('00/00/0000');
+          $('#whatsapp').mask('(00)00000-0000');
+
+        });
+
+
+
+    </script>
+</body>
+
+</html>
